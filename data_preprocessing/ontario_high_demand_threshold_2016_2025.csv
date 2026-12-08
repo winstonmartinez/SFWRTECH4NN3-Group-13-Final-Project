@@ -1,0 +1,6 @@
+scope,season,months,percentile,threshold_mw,n_training_hours
+global,all,1-12,90,18553.0,61144
+seasonal,winter,"12,1,2",90,18823.7,14944
+seasonal,spring,"3,4,5",90,16701.5,15456
+seasonal,summer,"6,7,8",90,20118.0,15456
+seasonal,fall,"9,10,11",90,17237.0,15288
